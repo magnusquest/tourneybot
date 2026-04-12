@@ -1,0 +1,36 @@
+{
+  "name": "tourneybot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "deploy": "tsx src/deploy-commands.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magnusquest/tourneybot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/magnusquest/tourneybot/issues"
+  },
+  "homepage": "https://github.com/magnusquest/tourneybot#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.0",
+    "discord.js": "^14.26.2",
+    "dotenv": "^17.4.2",
+    "graphql-request": "^7.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
